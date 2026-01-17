@@ -1,0 +1,9 @@
+ECHO est  activado.
+# Entorno virtual
+venv/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
